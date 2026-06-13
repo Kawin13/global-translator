@@ -1,4 +1,4 @@
-# 🌐 Global Translator v2
+# 🌐 Global Translator
 
 An enterprise-grade AI translation web app with **5-provider automatic fallback** — it always finds a working translation engine, even when one is down.
 
